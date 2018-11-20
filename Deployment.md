@@ -4,6 +4,7 @@
 
 ```
 > docker-compose -f src/main/docker/mysql.yml down
+> # continue if says default network not found
 > docker-compose -f src/main/docker/mysql.yml up -d
 > docker-compose -f src/main/docker/elasticsearch.yml up -d
 > export PORT=8080 
