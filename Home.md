@@ -27,7 +27,7 @@ curl -X POST "http://localhost:8080/api/authenticate" -H "accept: */*" -H "Conte
   "authorities" : [ {
     "name" : "ROLE_MANAGER"
   } ],
-  "jwt" : "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
+  "jwt" : "<your_token>"
 }
 
 ```
@@ -36,5 +36,22 @@ curl -X POST "http://localhost:8080/api/authenticate" -H "accept: */*" -H "Conte
 Requests that return multiple items will be paginated to 20 items by default. You can specify further pages with the ?page parameter. For some resources, you can also set a custom page size up to 100 with the ?size parameter. 
 
 ```
-curl 'https://api.github.com/user/repos?page=2&per_page=100'
+curl 'https://api.github.com/user/repos?page=2&size=100'
 ```
+
+## Pipeline
+
+### GET
+```
+curl -X GET "http://localhost:8080/api/pipelines" -H "accept: */*" -H "Authorization: Beare <your_token>"
+[ {
+  "id" : 1,
+  "name" : "Pre-Sales Pipeline",
+  "order" : 1
+}, {
+  "id" : 2,
+  "name" : "Sales Pipeline",
+  "order" : 2
+} ]
+```
+
