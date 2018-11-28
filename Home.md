@@ -1,13 +1,13 @@
 ##### Table of Contents  
-[Swagger](#headers)  
-[Authentication](#emphasis)  
-[Authentication](#emphasis)  
-[Authentication](#emphasis)  
-[Authentication](#emphasis)  
+[Swagger](#swagger)  
+[Authentication](#authentication)  
+[Pipelines](#pipelines)  
+[Stages](#stages)  
+[Deals](#deals)  
 [Authentication](#emphasis)  
 [Authentication](#emphasis)  
 
-## Api Doc
+## Swagger
 Start backend with below command:
 ```
 ./mvnw -P dev,swagger
