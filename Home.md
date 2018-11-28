@@ -39,7 +39,7 @@ Requests that return multiple items will be paginated to 20 items by default. Yo
 curl 'https://api.github.com/user/repos?page=2&size=100'
 ```
 
-## Pipeline
+## Pipelines
 
 ### Get One
 ```
@@ -95,4 +95,59 @@ curl -X DELETE "http://localhost:8080/api/pipelines/19" \
 }
 ```
 
+## Stages
+
+### Get One
+```
+curl -X GET "http://localhost:8080/api/stages/1" \
+	-H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
+
+{
+  "id" : 1,
+  "name" : "Pre-Sales Pipeline",
+  "order" : 1
+}
+```
+
+### Get
+```
+curl -X GET "http://localhost:8080/api/stages" -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
+
+[ {
+  "id" : 1,
+  "name" : "Pre-Sales Pipeline",
+  "order" : 1
+}, {
+  "id" : 2,
+  "name" : "Sales Pipeline",
+  "order" : 2
+} ]
+```
+### Post
+
+```
+curl -X POST "http://localhost:8080/api/stages" \
+	-H "Accept: application/json" \
+	-H "Content-Type: application/json" \
+        -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA" \
+        -d '{"name": "new_pipeline"}'
+
+{
+  "id" : 19,
+  "name" : "new_pipeline",
+  "order" : null
+}
+```
+### Delete
+```
+
+curl -X DELETE "http://localhost:8080/api/stages/19" \ 
+        -H "Authorization: eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
+
+{
+  "id" : 19,
+  "name" : null,
+  "order" : null
+}
+```
 
