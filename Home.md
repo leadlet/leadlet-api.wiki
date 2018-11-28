@@ -136,27 +136,27 @@ curl -X GET "http://localhost:8080/api/stages" -H "Authorization: Bearer eyJhbGc
 
 ```
 curl -X POST "http://localhost:8080/api/stages" \
-	-H "Accept: application/json" \
-	-H "Content-Type: application/json" \
+        -H "Accept: application/json" \
+        -H "Content-Type: application/json" \
         -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA" \
-        -d '{"name": "new_pipeline"}'
-
+        -d '{"name": "new_stage"}'
 {
-  "id" : 19,
-  "name" : "new_pipeline",
-  "order" : null
-}
+  "id" : 100,
+  "name" : "new_stage",
+  "pipelineId" : null,
+  "color" : null
 ```
 ### Delete
 ```
 
-curl -X DELETE "http://localhost:8080/api/stages/19" \ 
-        -H "Authorization: eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
+curl -X DELETE "http://localhost:8080/api/stages/100" \
+        -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
 
 {
-  "id" : 19,
+  "id" : 100,
   "name" : null,
-  "order" : null
+  "pipelineId" : null,
+  "color" : null
 }
 ```
 
