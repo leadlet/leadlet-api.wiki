@@ -99,13 +99,13 @@ curl -X DELETE "http://localhost:8080/api/pipelines/19" \
 
 ### Get One
 ```
-curl -X GET "http://localhost:8080/api/stages/1" \
-	-H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
-
+curl -X GET "http://localhost:8080/api/stages/10" \
+         -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
 {
-  "id" : 1,
-  "name" : "Pre-Sales Pipeline",
-  "order" : 1
+  "id" : 10,
+  "name" : "Incoming",
+  "pipelineId" : 1,
+  "color" : null
 }
 ```
 
@@ -114,14 +114,23 @@ curl -X GET "http://localhost:8080/api/stages/1" \
 curl -X GET "http://localhost:8080/api/stages" -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
 
 [ {
-  "id" : 1,
-  "name" : "Pre-Sales Pipeline",
-  "order" : 1
+  "id" : 10,
+  "name" : "Incoming",
+  "pipelineId" : 1,
+  "color" : null
 }, {
-  "id" : 2,
-  "name" : "Sales Pipeline",
-  "order" : 2
-} ]
+  "id" : 11,
+  "name" : "Qualified",
+  "pipelineId" : 1,
+  "color" : null
+}, {
+  "id" : 12,
+  "name" : "Quote",
+  "pipelineId" : 1,
+  "color" : null
+},
+...
+]
 ```
 ### Post
 
