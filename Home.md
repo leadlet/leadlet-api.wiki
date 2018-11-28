@@ -44,6 +44,7 @@ curl 'https://api.github.com/user/repos?page=2&size=100'
 ### GET
 ```
 curl -X GET "http://localhost:8080/api/pipelines" -H "accept: */*" -H "Authorization: Beare <your_token>"
+
 [ {
   "id" : 1,
   "name" : "Pre-Sales Pipeline",
@@ -54,4 +55,21 @@ curl -X GET "http://localhost:8080/api/pipelines" -H "accept: */*" -H "Authoriza
   "order" : 2
 } ]
 ```
+### POST
+
+```
+curl -X POST "http://localhost:8080/api/pipelines" \
+	-H "Accept: application/json" \
+	-H "Content-Type: application/json" \
+        -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA" \
+        -d '{"name": "new_pipeline"}'
+
+{
+  "id" : 19,
+  "name" : "new_pipeline",
+  "order" : null
+}
+```
+
+
 
