@@ -43,7 +43,7 @@ curl 'https://api.github.com/user/repos?page=2&size=100'
 
 ### GET
 ```
-curl -X GET "http://localhost:8080/api/pipelines" -H "accept: */*" -H "Authorization: Beare <your_token>"
+curl -X GET "http://localhost:8080/api/pipelines" -H "Authorization: Beare <your_token>"
 
 [ {
   "id" : 1,
@@ -70,6 +70,17 @@ curl -X POST "http://localhost:8080/api/pipelines" \
   "order" : null
 }
 ```
+### Delete
+```
 
+curl -X DELETE "http://localhost:8080/api/pipelines/19" \ 
+        -H "Authorization: <your_token>"
+
+{
+  "id" : 19,
+  "name" : null,
+  "order" : null
+}
+```
 
 
