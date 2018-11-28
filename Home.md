@@ -1,15 +1,13 @@
 Welcome to the leadlet-api wiki!
-## API DOC
+## Api Doc
 Start backend with below command:
 ```
 ./mvnw -P dev,swagger
 ```
 Browse `http://localhost:8080/swagger-ui.html` to see documentation.
 
-
 ## Authentication
 Leadlet provides basic authentication.
-
 
 ```
 curl -X POST "http://localhost:8080/api/authenticate" -H "accept: */*" -H "Content-Type: aplication/json" -d '{ "password": "test", "username": "bfurmonger0@xinhuanet.com"}'
@@ -34,3 +32,9 @@ curl -X POST "http://localhost:8080/api/authenticate" -H "accept: */*" -H "Conte
 
 ```
 
+## Pagination
+Requests that return multiple items will be paginated to 20 items by default. You can specify further pages with the ?page parameter. For some resources, you can also set a custom page size up to 100 with the ?size parameter. 
+
+```
+curl 'https://api.github.com/user/repos?page=2&per_page=100'
+```
