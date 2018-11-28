@@ -179,8 +179,8 @@ Here is the list of queryable fields:
 * lostReason
 
 ```
-curl -X GET "http://localhost:8080/api/deals?q=pipeline_id:1%20AND%20stage_id:11&page=0&size=2" \
-        -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
+curl -X GET "http://localhost:8080/api/deals?q=pipeline_id:1%20AND%20stage_id:11&page=0&size=2&sort=priority,asc" \
+       -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
 [ {
   "id" : 101,
   "title" : "id luctus nec molestie sed justo",
@@ -250,9 +250,9 @@ curl -X GET "http://localhost:8080/api/deals?q=pipeline_id:1%20AND%20stage_id:11
     "name" : "high price"
   }
 }, {
-  "id" : 132,
-  "title" : "donec ut",
-  "priority" : 33,
+  "id" : 111,
+  "title" : "maecenas rhoncus aliquam lacus",
+  "priority" : 12,
   "stage" : {
     "id" : 11,
     "name" : "Qualified",
@@ -265,18 +265,18 @@ curl -X GET "http://localhost:8080/api/deals?q=pipeline_id:1%20AND%20stage_id:11
     "order" : 1
   },
   "person" : {
-    "id" : 111,
-    "name" : "Kenon",
-    "address" : "Livard",
-    "title" : "klivardb@nbcnews.com",
+    "id" : 182,
+    "name" : "Karrie",
+    "address" : "Zollner",
+    "title" : "kzollner2a@economist.com",
     "phones" : [ ],
-    "email" : "klivardb@bravesites.com"
+    "email" : "kzollner2a@wikia.com"
   },
   "agent" : {
-    "id" : 12,
-    "login" : "jhesey2@quantcast.com",
-    "firstName" : "Janot",
-    "lastName" : "Hesey",
+    "id" : 10,
+    "login" : "bfurmonger0@xinhuanet.com",
+    "firstName" : "Bartie",
+    "lastName" : "Furmonger",
     "imageUrl" : "",
     "activated" : true,
     "langKey" : "en",
@@ -287,7 +287,7 @@ curl -X GET "http://localhost:8080/api/deals?q=pipeline_id:1%20AND%20stage_id:11
     "authorities" : [ {
       "name" : "ROLE_MANAGER"
     } ],
-    "teamId" : 44,
+    "teamId" : 12,
     "teamLead" : true
   },
   "createdDate" : "2018-11-20T19:20:48Z",
@@ -295,12 +295,18 @@ curl -X GET "http://localhost:8080/api/deals?q=pipeline_id:1%20AND%20stage_id:11
   "possibleCloseDate" : null,
   "dealValue" : {
     "currency" : null,
-    "potentialValue" : 65.35
+    "potentialValue" : 95.44
   },
-  "dealSource" : null,
-  "dealChannel" : null,
+  "dealSource" : {
+    "id" : 6,
+    "name" : "Eksi Sozluk"
+  },
+  "dealChannel" : {
+    "id" : 2,
+    "name" : "Landing Page"
+  },
   "products" : [ ],
-  "activityStatus" : "TODAY",
+  "activityStatus" : "IN_FUTURE",
   "dealStatus" : "NOT_SET",
   "lostReason" : {
     "id" : 1,
