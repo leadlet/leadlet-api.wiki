@@ -162,6 +162,80 @@ curl -X DELETE "http://localhost:8080/api/stages/100" \
 ## Deals
 
 ### Get Deal
+```
+curl -X GET "http://localhost:8080/api/deals/101" \
+> -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
+{
+  "id" : 101,
+  "title" : "id luctus nec molestie sed justo",
+  "priority" : 2,
+  "stage" : {
+    "id" : 11,
+    "name" : "Qualified",
+    "pipelineId" : 1,
+    "color" : null
+  },
+  "pipeline" : {
+    "id" : 1,
+    "name" : "Pre-Sales Pipeline",
+    "order" : 1
+  },
+  "person" : {
+    "id" : 126,
+    "name" : "Susanne",
+    "address" : "Grigoriev",
+    "title" : "sgrigorievq@themeforest.net",
+    "phones" : [ ],
+    "email" : "sgrigorievq@about.me"
+  },
+  "agent" : {
+    "id" : 11,
+    "login" : "hpendered1@sakura.ne.jp",
+    "firstName" : "Hyacinthe",
+    "lastName" : "Pendered",
+    "imageUrl" : "",
+    "activated" : true,
+    "langKey" : "en",
+    "createdBy" : null,
+    "createdDate" : null,
+    "lastModifiedBy" : null,
+    "lastModifiedDate" : null,
+    "authorities" : [ {
+      "name" : "ROLE_MANAGER"
+    } ],
+    "teamId" : 31,
+    "teamLead" : true
+  },
+  "createdDate" : "2018-11-20T19:20:48Z",
+  "lastModifiedDate" : null,
+  "possibleCloseDate" : null,
+  "dealValue" : {
+    "currency" : null,
+    "potentialValue" : 11.25
+  },
+  "dealSource" : {
+    "id" : 2,
+    "name" : "Google"
+  },
+  "dealChannel" : {
+    "id" : 1,
+    "name" : "Social Media Agent"
+  },
+  "products" : [ {
+    "id" : 1,
+    "name" : "ortodontik tedavisi",
+    "price" : 6000.0,
+    "description" : "dislerdeki bozukluklar giderilir"
+  } ],
+  "activityStatus" : "EXPIRED",
+  "dealStatus" : "NOT_SET",
+  "lostReason" : {
+    "id" : 1,
+    "name" : "high price"
+  }
+}
+
+```
 
 ### Get Deals
 Deals endpoint supports query parameter `q`, we expect `q` in lucene query format. 
