@@ -398,6 +398,207 @@ curl -X GET "http://localhost:8080/api/deals?q=pipeline_id:1%20AND%20stage_id:11
 ```
 
 ## Activities
+### Get 
+```
+curl -X GET "http://localhost:8080/api/activities?q=activity_type:EMAIL%20AND%20is_done:true&page=0&size=2&sort=id,asc" \
+      -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
+[ {
+  "id" : 177,
+  "title" : "lectus aliquam sit amet",
+  "memo" : "diam cras pellentesque",
+  "start" : "2018-01-02T23:00:00Z",
+  "end" : "2018-01-06T23:00:00Z",
+  "type" : null,
+  "deal" : {
+    "id" : 112,
+    "title" : "eget congue eget",
+    "priority" : 13,
+    "stage" : {
+      "id" : 14,
+      "name" : "X",
+      "pipelineId" : 1,
+      "color" : null
+    },
+    "pipeline" : {
+      "id" : 1,
+      "name" : "Pre-Sales Pipeline",
+      "order" : 1
+    },
+    "person" : {
+      "id" : 122,
+      "name" : "Verna",
+      "address" : "Dewbury",
+      "title" : "vdewburym@dmoz.org",
+      "phones" : [ ],
+      "email" : "vdewburym@msn.com"
+    },
+    "agent" : {
+      "id" : 14,
+      "login" : "czavattari4@spotify.com",
+      "firstName" : "Carry",
+      "lastName" : "Zavattari",
+      "imageUrl" : "",
+      "activated" : true,
+      "langKey" : "en",
+      "createdBy" : null,
+      "createdDate" : null,
+      "lastModifiedBy" : null,
+      "lastModifiedDate" : null,
+      "authorities" : [ {
+        "name" : "ROLE_MANAGER"
+      } ],
+      "teamId" : 24,
+      "teamLead" : true
+    },
+    "createdDate" : "2018-11-20T19:20:48Z",
+    "lastModifiedDate" : null,
+    "possibleCloseDate" : null,
+    "dealValue" : {
+      "currency" : null,
+      "potentialValue" : 57.69
+    },
+    "dealSource" : {
+      "id" : 7,
+      "name" : "Onedio"
+    },
+    "dealChannel" : {
+      "id" : 2,
+      "name" : "Landing Page"
+    },
+    "products" : [ ],
+    "activityStatus" : "IN_FUTURE",
+    "dealStatus" : "NOT_SET",
+    "lostReason" : {
+      "id" : 1,
+      "name" : "high price"
+    }
+  },
+  "person" : {
+    "id" : 172,
+    "name" : "Jasmin",
+    "address" : "Blaydon",
+    "title" : "jblaydon20@e-recht24.de",
+    "phones" : [ ],
+    "email" : "jblaydon20@php.net"
+  },
+  "agent" : {
+    "id" : 13,
+    "login" : "sdrewes3@cdc.gov",
+    "firstName" : "Sioux",
+    "lastName" : "Drewes",
+    "imageUrl" : "",
+    "activated" : true,
+    "langKey" : "en",
+    "createdBy" : null,
+    "createdDate" : null,
+    "lastModifiedBy" : null,
+    "lastModifiedDate" : null,
+    "authorities" : [ {
+      "name" : "ROLE_MANAGER"
+    } ],
+    "teamId" : 11,
+    "teamLead" : true
+  },
+  "location" : null,
+  "done" : true,
+  "closedDate" : null
+}, {
+  "id" : 185,
+  "title" : "cubilia curae nulla dapibus",
+  "memo" : "donec diam neque vestibulum",
+  "start" : "2018-01-03T23:00:00Z",
+  "end" : "2018-01-09T23:00:00Z",
+  "type" : null,
+  "deal" : {
+    "id" : 174,
+    "title" : "leo odio porttitor id consequat in",
+    "priority" : 75,
+    "stage" : {
+      "id" : 18,
+      "name" : "Closure2",
+      "pipelineId" : 2,
+      "color" : null
+    },
+    "pipeline" : {
+      "id" : 2,
+      "name" : "Sales Pipeline",
+      "order" : 2
+    },
+    "person" : {
+      "id" : 195,
+      "name" : "Maxine",
+      "address" : "Secker",
+      "title" : "msecker2n@webnode.com",
+      "phones" : [ ],
+      "email" : "msecker2n@house.gov"
+    },
+    "agent" : {
+      "id" : 11,
+      "login" : "hpendered1@sakura.ne.jp",
+      "firstName" : "Hyacinthe",
+      "lastName" : "Pendered",
+      "imageUrl" : "",
+      "activated" : true,
+      "langKey" : "en",
+      "createdBy" : null,
+      "createdDate" : null,
+      "lastModifiedBy" : null,
+      "lastModifiedDate" : null,
+      "authorities" : [ {
+        "name" : "ROLE_MANAGER"
+      } ],
+      "teamId" : 31,
+      "teamLead" : true
+    },
+    "createdDate" : "2018-11-20T19:20:48Z",
+    "lastModifiedDate" : null,
+    "possibleCloseDate" : null,
+    "dealValue" : {
+      "currency" : null,
+      "potentialValue" : 81.62
+    },
+    "dealSource" : null,
+    "dealChannel" : null,
+    "products" : [ ],
+    "activityStatus" : "TODAY",
+    "dealStatus" : "NOT_SET",
+    "lostReason" : {
+      "id" : 1,
+      "name" : "high price"
+    }
+  },
+  "person" : {
+    "id" : 145,
+    "name" : "Marje",
+    "address" : "Kilty",
+    "title" : "mkilty19@rediff.com",
+    "phones" : [ ],
+    "email" : "mkilty19@51.la"
+  },
+  "agent" : {
+    "id" : 14,
+    "login" : "czavattari4@spotify.com",
+    "firstName" : "Carry",
+    "lastName" : "Zavattari",
+    "imageUrl" : "",
+    "activated" : true,
+    "langKey" : "en",
+    "createdBy" : null,
+    "createdDate" : null,
+    "lastModifiedBy" : null,
+    "lastModifiedDate" : null,
+    "authorities" : [ {
+      "name" : "ROLE_MANAGER"
+    } ],
+    "teamId" : 24,
+    "teamLead" : true
+  },
+  "location" : null,
+  "done" : true,
+  "closedDate" : null
+} ]
+
+```
 
 ## Persons
 
