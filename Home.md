@@ -41,7 +41,7 @@ curl 'https://api.github.com/user/repos?page=2&size=100'
 
 ## Pipeline
 
-### GET
+### Get
 ```
 curl -X GET "http://localhost:8080/api/pipelines" -H "Authorization: Beare <your_token>"
 
@@ -55,7 +55,7 @@ curl -X GET "http://localhost:8080/api/pipelines" -H "Authorization: Beare <your
   "order" : 2
 } ]
 ```
-### POST
+### Post
 
 ```
 curl -X POST "http://localhost:8080/api/pipelines" \
