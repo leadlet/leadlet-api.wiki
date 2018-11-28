@@ -4,8 +4,8 @@
 [Pipelines](#pipelines)  
 [Stages](#stages)  
 [Deals](#deals)  
-[Authentication](#emphasis)  
-[Authentication](#emphasis)  
+[Activities](#activities)  
+[Persons](#persons)  
 
 ## Swagger
 Start backend with below command:
@@ -396,3 +396,9 @@ curl -X GET "http://localhost:8080/api/deals?q=pipeline_id:1%20AND%20stage_id:11
   }
 } ]
 ```
+
+## Activities
+
+## Persons
+
+
