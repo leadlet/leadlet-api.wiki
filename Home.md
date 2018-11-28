@@ -41,6 +41,18 @@ curl 'https://api.github.com/user/repos?page=2&size=100'
 
 ## Pipeline
 
+### Get One
+```
+curl -X GET "http://localhost:8080/api/pipelines/1" \
+	-H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
+
+{
+  "id" : 1,
+  "name" : "Pre-Sales Pipeline",
+  "order" : 1
+}
+```
+
 ### Get
 ```
 curl -X GET "http://localhost:8080/api/pipelines" -H "Authorization: Beare <your_token>"
