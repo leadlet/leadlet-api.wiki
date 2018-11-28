@@ -398,7 +398,20 @@ curl -X GET "http://localhost:8080/api/deals?q=pipeline_id:1%20AND%20stage_id:11
 ```
 
 ## Activities
-### Get 
+### Get
+Activities endpoint supports query parameter `q`, we expect `q` in lucene query format. 
+Here is the list of queryable fields:
+* id
+* created_date
+* start_date
+* activity_type
+* title
+* is_done
+* person_id
+* deal_id
+* agent_id
+* app_account_id
+
 ```
 curl -X GET "http://localhost:8080/api/activities?q=activity_type:EMAIL%20AND%20is_done:true&page=0&size=2&sort=id,asc" \
       -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
