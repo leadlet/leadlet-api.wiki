@@ -12,7 +12,7 @@ Start backend with below command:
 ```
 ./mvnw -P dev,swagger
 ```
-Browse `http://localhost:8080/swagger-ui.html` to see documentation.
+Browse `http://ns344214.ip-188-165-194.eu:8080/swagger-ui.html` to see documentation.
 
 ## Authentication
 Leadlet provides basic authentication.
@@ -54,8 +54,8 @@ curl 'https://api.github.com/user/repos?page=2&size=100'
 
 ### Get One
 ```
-curl -X GET "http://localhost:8080/api/pipelines/1" \
-	-H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
+curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/pipelines/1" \
+      -H "Authorization: Bearer <your_token>"
 
 {
   "id" : 1,
@@ -66,7 +66,7 @@ curl -X GET "http://localhost:8080/api/pipelines/1" \
 
 ### Get
 ```
-curl -X GET "http://localhost:8080/api/pipelines" -H "Authorization: Beare <your_token>"
+curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/pipelines" -H "Authorization: Beare <your_token>"
 
 [ {
   "id" : 1,
@@ -81,10 +81,10 @@ curl -X GET "http://localhost:8080/api/pipelines" -H "Authorization: Beare <your
 ### Post
 
 ```
-curl -X POST "http://localhost:8080/api/pipelines" \
-	-H "Accept: application/json" \
-	-H "Content-Type: application/json" \
-        -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA" \
+curl -X POST "http://ns344214.ip-188-165-194.eu:8080/api/pipelines" \
+      -H "Accept: application/json" \
+      -H "Content-Type: application/json" \
+        -H "Authorization: Bearer <your_token>" \
         -d '{"name": "new_pipeline"}'
 
 {
@@ -96,7 +96,7 @@ curl -X POST "http://localhost:8080/api/pipelines" \
 ### Delete
 ```
 
-curl -X DELETE "http://localhost:8080/api/pipelines/19" \ 
+curl -X DELETE "http://ns344214.ip-188-165-194.eu:8080/api/pipelines/19" \ 
         -H "Authorization: <your_token>"
 
 {
@@ -110,8 +110,8 @@ curl -X DELETE "http://localhost:8080/api/pipelines/19" \
 
 ### Get One
 ```
-curl -X GET "http://localhost:8080/api/stages/10" \
-         -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
+curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/stages/10" \
+         -H "Authorization: Bearer <your_token>"
 {
   "id" : 10,
   "name" : "Incoming",
@@ -122,7 +122,7 @@ curl -X GET "http://localhost:8080/api/stages/10" \
 
 ### Get
 ```
-curl -X GET "http://localhost:8080/api/stages" -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
+curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/stages" -H "Authorization: Bearer <your_token>"
 
 [ {
   "id" : 10,
@@ -146,10 +146,10 @@ curl -X GET "http://localhost:8080/api/stages" -H "Authorization: Bearer eyJhbGc
 ### Post
 
 ```
-curl -X POST "http://localhost:8080/api/stages" \
+curl -X POST "http://ns344214.ip-188-165-194.eu:8080/api/stages" \
         -H "Accept: application/json" \
         -H "Content-Type: application/json" \
-        -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA" \
+        -H "Authorization: Bearer <your_token>" \
         -d '{"name": "new_stage"}'
 {
   "id" : 100,
@@ -160,8 +160,8 @@ curl -X POST "http://localhost:8080/api/stages" \
 ### Delete
 ```
 
-curl -X DELETE "http://localhost:8080/api/stages/100" \
-        -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
+curl -X DELETE "http://ns344214.ip-188-165-194.eu:8080/api/stages/100" \
+        -H "Authorization: Bearer <your_token>"
 
 {
   "id" : 100,
@@ -174,8 +174,8 @@ curl -X DELETE "http://localhost:8080/api/stages/100" \
 
 ### Get Deal
 ```
-curl -X GET "http://localhost:8080/api/deals/101" \
-> -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
+curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/deals/101" \
+> -H "Authorization: Bearer <your_token>"
 {
   "id" : 101,
   "title" : "id luctus nec molestie sed justo",
@@ -264,8 +264,8 @@ Here is the list of queryable fields:
 * lostReason
 
 ```
-curl -X GET "http://localhost:8080/api/deals?q=pipeline_id:1%20AND%20stage_id:11&page=0&size=2&sort=priority,asc" \
-       -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
+curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/deals?q=pipeline_id:1%20AND%20stage_id:11&page=0&size=2&sort=priority,asc" \
+       -H "Authorization: Bearer <your_token>"
 [ {
   "id" : 101,
   "title" : "id luctus nec molestie sed justo",
@@ -416,8 +416,8 @@ Here is the list of queryable fields:
 * app_account_id
 
 ```
-curl -X GET "http://localhost:8080/api/activities?q=activity_type:EMAIL%20AND%20is_done:true&page=0&size=2&sort=id,asc" \
-      -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzUyMTI1Mn0.esymg6voBWXcaupgHeFxiKQsg9BH8VUujC54kAuVT_bBAqJ1fEqLt4JDB7CvOjvQBa6gwMRWowmNwxD4Sr10UA"
+curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/activities?q=activity_type:EMAIL%20AND%20is_done:true&page=0&size=2&sort=id,asc" \
+      -H "Authorization: Bearer <your_token>"
 [ {
   "id" : 177,
   "title" : "lectus aliquam sit amet",
