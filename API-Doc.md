@@ -1,5 +1,6 @@
 ##### Table of Contents  
 [Swagger](#swagger)  
+[Sample Authenticated Request](#sample-authenticated-request)
 [Authentication](#authentication)  
 [Pipelines](#pipelines)  
 [Stages](#stages)  
@@ -15,6 +16,8 @@ Start backend with below command:
 Browse `http://ns344214.ip-188-165-194.eu:8080/swagger-ui.html` to see documentation.
 
 ## Sample Authenticated Request
+First make authenticate request, get token, use token all preceding requests.
+
 ```
 curl -X POST "http://ns344214.ip-188-165-194.eu:8080/api/authenticate" \
        -H "Accept: application/json" \
