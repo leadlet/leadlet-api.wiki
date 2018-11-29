@@ -18,10 +18,10 @@ Browse `http://localhost:8080/swagger-ui.html` to see documentation.
 Leadlet provides basic authentication.
 
 ```
-curl -X POST "http://localhost:8080/api/authenticate" \
-        -H "Accept: application/json" \
-	-H "Content-Type: application/json" \ 
-        -d '{ "password": "test", "username": "bfurmonger0@xinhuanet.com"}'
+curl -X POST "http://ns344214.ip-188-165-194.eu:8080/api/authenticate" \
+      -H "Accept: application/json" \
+      -H "Content-Type: application/json" \
+      -d '{ "password": "test", "username": "bfurmonger0@xinhuanet.com"}'
 
 {
   "id" : 10,
