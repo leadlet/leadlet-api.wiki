@@ -18,3 +18,12 @@
 
 ## Production Deploy
 
+
+
+## Swagger
+Start backend with below command:
+```
+./mvnw -P dev,swagger
+```
+Browse `http://ns344214.ip-188-165-194.eu:8080/swagger-ui.html` to see documentation.
+
