@@ -14,6 +14,46 @@ Start backend with below command:
 ```
 Browse `http://ns344214.ip-188-165-194.eu:8080/swagger-ui.html` to see documentation.
 
+## Sample Authenticated Request
+```
+curl -X POST "http://ns344214.ip-188-165-194.eu:8080/api/authenticate" \
+       -H "Accept: application/json" \
+       -H "Content-Type: application/json" \
+       -d '{ "password": "test", "username": "bfurmonger0@xinhuanet.com"}'
+
+{
+  "id": 10,
+  "login": "bfurmonger0@xinhuanet.com",
+  "firstName": "Bartie",
+  "lastName": "Furmonger",
+  "imageUrl": "",
+  "activated": true,
+  "langKey": "en",
+  "createdBy": null,
+  "createdDate": null,
+  "lastModifiedBy": null,
+  "lastModifiedDate": null,
+  "authorities": [
+    {
+      "name": "ROLE_MANAGER"
+    }
+  ],
+  "teamId": null,
+  "jwt": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzU0NjMyN30.9SfJvkJAIb0-KgPmkXI0Hahcjpmp3zmIOIVOtTcY6uw1tYuJU-fvCEzeZGg-lbYtf23c1MxOoy6PDdo2-jCzEg",
+  "teamLead": true
+}
+
+
+curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/pipelines/1" \
+      -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0MzU0NjMyN30.9SfJvkJAIb0-KgPmkXI0Hahcjpmp3zmIOIVOtTcY6uw1tYuJU-fvCEzeZGg-lbYtf23c1MxOoy6PDdo2-jCzEg"
+
+{
+  "id" : 1,
+  "name" : "Pre-Sales Pipeline",
+  "order" : 1
+}
+
+```
 ## Authentication
 Leadlet provides basic authentication.
 
