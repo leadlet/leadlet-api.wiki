@@ -1,12 +1,12 @@
 ##### Table of Contents  
-[Swagger](#swagger)  
-[Sample Authenticated Request](#sample-authenticated-request)
-[Authentication](#authentication)  
-[Pipelines](#pipelines)  
-[Stages](#stages)  
-[Deals](#deals)  
-[Activities](#activities)  
-[Persons](#persons)  
+* [Swagger](#swagger)  
+* [Sample Authenticated Request](#sample-authenticated-request)
+* [Authentication](#authentication)  
+* [Pipelines](#pipelines)  
+* [Stages](#stages)  
+* [Deals](#deals)  
+* [Activities](#activities)  
+* [Persons](#persons)  
 
 ## Swagger
 Start backend with below command:
