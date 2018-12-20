@@ -45,8 +45,7 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/pipelines/1" \
 
 {
   "id" : 1,
-  "name" : "Pre-Sales Pipeline",
-  "order" : 1
+  "name" : "Pre-Sales Pipeline"
 }
 
 ```
@@ -95,8 +94,7 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/pipelines/1" \
 
 {
   "id" : 1,
-  "name" : "Pre-Sales Pipeline",
-  "order" : 1
+  "name" : "Pre-Sales Pipeline"
 }
 ```
 
@@ -106,12 +104,10 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/pipelines" -H "Authoriza
 
 [ {
   "id" : 1,
-  "name" : "Pre-Sales Pipeline",
-  "order" : 1
+  "name" : "Pre-Sales Pipeline"
 }, {
   "id" : 2,
-  "name" : "Sales Pipeline",
-  "order" : 2
+  "name" : "Sales Pipeline"
 } ]
 ```
 ### Post
@@ -125,8 +121,7 @@ curl -X POST "http://ns344214.ip-188-165-194.eu:8080/api/pipelines" \
 
 {
   "id" : 19,
-  "name" : "new_pipeline",
-  "order" : null
+  "name" : "new_pipeline"
 }
 ```
 ### Delete
@@ -137,8 +132,7 @@ curl -X DELETE "http://ns344214.ip-188-165-194.eu:8080/api/pipelines/19" \
 
 {
   "id" : 19,
-  "name" : null,
-  "order" : null
+  "name" : null
 }
 ```
 
@@ -151,8 +145,7 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/stages/10" \
 {
   "id" : 10,
   "name" : "Incoming",
-  "pipelineId" : 1,
-  "color" : null
+  "pipelineId" : 1
 }
 ```
 
@@ -163,18 +156,15 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/stages" -H "Authorizatio
 [ {
   "id" : 10,
   "name" : "Incoming",
-  "pipelineId" : 1,
-  "color" : null
+  "pipelineId" : 1
 }, {
   "id" : 11,
   "name" : "Qualified",
-  "pipelineId" : 1,
-  "color" : null
+  "pipelineId" : 1
 }, {
   "id" : 12,
   "name" : "Quote",
-  "pipelineId" : 1,
-  "color" : null
+  "pipelineId" : 1
 },
 ...
 ]
@@ -190,8 +180,8 @@ curl -X POST "http://ns344214.ip-188-165-194.eu:8080/api/stages" \
 {
   "id" : 100,
   "name" : "new_stage",
-  "pipelineId" : null,
-  "color" : null
+  "pipelineId" : null
+}
 ```
 ### Delete
 ```
@@ -202,8 +192,7 @@ curl -X DELETE "http://ns344214.ip-188-165-194.eu:8080/api/stages/100" \
 {
   "id" : 100,
   "name" : null,
-  "pipelineId" : null,
-  "color" : null
+  "pipelineId" : null
 }
 ```
 ## Deals
@@ -219,13 +208,11 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/deals/101" \
   "stage" : {
     "id" : 11,
     "name" : "Qualified",
-    "pipelineId" : 1,
-    "color" : null
+    "pipelineId" : 1
   },
   "pipeline" : {
     "id" : 1,
-    "name" : "Pre-Sales Pipeline",
-    "order" : 1
+    "name" : "Pre-Sales Pipeline"
   },
   "person" : {
     "id" : 126,
@@ -309,13 +296,11 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/deals?q=pipeline_id:1%20
   "stage" : {
     "id" : 11,
     "name" : "Qualified",
-    "pipelineId" : 1,
-    "color" : null
+    "pipelineId" : 1
   },
   "pipeline" : {
     "id" : 1,
-    "name" : "Pre-Sales Pipeline",
-    "order" : 1
+    "name" : "Pre-Sales Pipeline"
   },
   "person" : {
     "id" : 126,
@@ -377,13 +362,11 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/deals?q=pipeline_id:1%20
   "stage" : {
     "id" : 11,
     "name" : "Qualified",
-    "pipelineId" : 1,
-    "color" : null
+    "pipelineId" : 1
   },
   "pipeline" : {
     "id" : 1,
-    "name" : "Pre-Sales Pipeline",
-    "order" : 1
+    "name" : "Pre-Sales Pipeline"
   },
   "person" : {
     "id" : 182,
@@ -468,13 +451,11 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/activities?q=activity_ty
     "stage" : {
       "id" : 14,
       "name" : "X",
-      "pipelineId" : 1,
-      "color" : null
+      "pipelineId" : 1
     },
     "pipeline" : {
       "id" : 1,
-      "name" : "Pre-Sales Pipeline",
-      "order" : 1
+      "name" : "Pre-Sales Pipeline"
     },
     "person" : {
       "id" : 122,
@@ -568,13 +549,11 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/activities?q=activity_ty
     "stage" : {
       "id" : 18,
       "name" : "Closure2",
-      "pipelineId" : 2,
-      "color" : null
+      "pipelineId" : 2
     },
     "pipeline" : {
       "id" : 2,
-      "name" : "Sales Pipeline",
-      "order" : 2
+      "name" : "Sales Pipeline"
     },
     "person" : {
       "id" : 195,
