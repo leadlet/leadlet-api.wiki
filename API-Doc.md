@@ -632,5 +632,52 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/activities?q=activity_ty
 ```
 
 ## Contacts
+### Get One
 
+```
+curl -X GET "http://localhost:8080/api/contacts/100" \
+      -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0NTUxNTQwMH0.guhQ2p34GTiVgcXgh3TrQHOnJpnXwoZ9UJ76mPUl8FjEkQJikOo9A1w9crMBFuWEurVJt7jx4TFFdu8S7ZowmQ"
+{
+  "id" : 100,
+  "name" : "Julis",
+  "address" : "Bucklan",
+  "login" : "jbucklan0@blogtalkradio.com",
+  "gender" : "M",
+  "phones" : [ ],
+  "email" : "jbucklan0@huffingtonpost.com"
+}
+```
 
+### Get 
+Contacts get endpoint does not support query parameters yet.
+
+```
+curl -X GET "http://localhost:8080/api/contacts" \
+      -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0NTUxNTQwMH0.guhQ2p34GTiVgcXgh3TrQHOnJpnXwoZ9UJ76mPUl8FjEkQJikOo9A1w9crMBFuWEurVJt7jx4TFFdu8S7ZowmQ"
+[ {
+  "id" : 100,
+  "name" : "Julis",
+  "address" : "Bucklan",
+  "login" : "jbucklan0@blogtalkradio.com",
+  "gender" : "M",
+  "phones" : [ ],
+  "email" : "jbucklan0@huffingtonpost.com"
+}, {
+  "id" : 101,
+  "name" : "Ruy",
+  "address" : "Sivess",
+  "login" : "rsivess1@ezinearticles.com",
+  "gender" : "M",
+  "phones" : [ ],
+  "email" : "rsivess1@macromedia.com"
+}, {
+  "id" : 102,
+  "name" : "Lynett",
+  "address" : "Caldron",
+  "login" : "lcaldron2@live.com",
+  "gender" : "M",
+  "phones" : [ ],
+  "email" : "lcaldron2@acquirethisname.com"
+}, ...
+]
+```
