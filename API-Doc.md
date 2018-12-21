@@ -6,6 +6,7 @@
 * [Deals](#deals)  
 * [Activities](#activities)  
 * [Contacts](#contacts)  
+* [Products](#products)  
 
 
 ## Sample Authenticated Request
@@ -706,4 +707,75 @@ curl -X DELETE "http://localhost:8080/api/contacts/1000" \
      -H "Authorization: Bearer <token>" 
 
 [ 1000 ]
+```
+
+## Products
+### Get One
+
+```
+curl -X GET "http://localhost:8080/api/products/1" \
+>       -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0NTUxNTQwMH0.guhQ2p34GTiVgcXgh3TrQHOnJpnXwoZ9UJ76mPUl8FjEkQJikOo9A1w9crMBFuWEurVJt7jx4TFFdu8S7ZowmQ"
+{
+  "id" : 1,
+  "name" : "ortodontik tedavisi",
+  "price" : 6000.0,
+  "description" : "dislerdeki bozukluklar giderilir"
+}
+```
+
+### Get 
+Contacts get endpoint does not support query parameters yet.
+
+```
+curl -X GET "http://localhost:8080/api/products" \
+>       -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0NTUxNTQwMH0.guhQ2p34GTiVgcXgh3TrQHOnJpnXwoZ9UJ76mPUl8FjEkQJikOo9A1w9crMBFuWEurVJt7jx4TFFdu8S7ZowmQ"
+[ {
+  "id" : 1,
+  "name" : "ortodontik tedavisi",
+  "price" : 6000.0,
+  "description" : "dislerdeki bozukluklar giderilir"
+}, {
+  "id" : 2,
+  "name" : "internet paketi",
+  "price" : 80.0,
+  "description" : "ayda 80tl ye internet paketi"
+}, {
+  "id" : 3,
+  "name" : "kiralık minik daireler",
+  "price" : 2500.0,
+  "description" : "bekarlar icin"
+}, {
+  "id" : 4,
+  "name" : "dis implanti",
+  "price" : 6000.0,
+  "description" : "eksik disler giderilir"
+} ]
+```
+
+### Post
+
+```
+curl -X POST "http://localhost:8080/api/products" \
+>        -H "Accept: application/json" \
+>        -H "Content-Type: application/json" \
+>        -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0NTUxNTQwMH0.guhQ2p34GTiVgcXgh3TrQHOnJpnXwoZ9UJ76mPUl8FjEkQJikOo9A1w9crMBFuWEurVJt7jx4TFFdu8S7ZowmQ" \
+>        -d '{"name" : "test products", "price" : 6000.0, "description" : "lorem ipsum" }'
+{
+  "id" : 5,
+  "name" : "test products",
+  "price" : 6000.0,
+  "description" : "lorem ipsum"
+}
+```
+### Delete
+```
+curl -X DELETE "http://localhost:8080/api/products/5" \
+     -H "Authorization: Bearer <token>" 
+
+{
+  "id" : 5,
+  "name" : null,
+  "price" : null,
+  "description" : null
+}
 ```
