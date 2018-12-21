@@ -5,7 +5,7 @@
 * [Stages](#stages)  
 * [Deals](#deals)  
 * [Activities](#activities)  
-* [Persons](#persons)  
+* [Contacts](#contacs)  
 
 
 ## Sample Authenticated Request
@@ -631,6 +631,6 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/activities?q=activity_ty
 
 ```
 
-## Persons
+## Contacts
 
 
