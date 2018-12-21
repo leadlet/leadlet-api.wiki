@@ -7,7 +7,7 @@
 * [Activities](#activities)  
 * [Contacts](#contacts)  
 * [Products](#products)  
-
+* [Notes](#notes)  
 
 ## Sample Authenticated Request
 First make authenticate request, get token, use token all preceding requests.
@@ -636,8 +636,8 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/activities?q=activity_ty
 ### Get One
 
 ```
-curl -X GET "http://localhost:8080/api/contacts/100" \
-      -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0NTUxNTQwMH0.guhQ2p34GTiVgcXgh3TrQHOnJpnXwoZ9UJ76mPUl8FjEkQJikOo9A1w9crMBFuWEurVJt7jx4TFFdu8S7ZowmQ"
+curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/contacts/100" \
+      -H "Authorization: Bearer <token>"
 {
   "id" : 100,
   "name" : "Julis",
@@ -653,8 +653,8 @@ curl -X GET "http://localhost:8080/api/contacts/100" \
 Contacts get endpoint does not support query parameters yet.
 
 ```
-curl -X GET "http://localhost:8080/api/contacts" \
-      -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0NTUxNTQwMH0.guhQ2p34GTiVgcXgh3TrQHOnJpnXwoZ9UJ76mPUl8FjEkQJikOo9A1w9crMBFuWEurVJt7jx4TFFdu8S7ZowmQ"
+curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/contacts" \
+      -H "Authorization: Bearer <token>"
 [ {
   "id" : 100,
   "name" : "Julis",
@@ -686,7 +686,7 @@ curl -X GET "http://localhost:8080/api/contacts" \
 ### Post
 
 ```
-curl -X POST "http://localhost:8080/api/contacts" \
+curl -X POST "http://ns344214.ip-188-165-194.eu:8080/api/contacts" \
        -H "Accept: application/json" \
        -H "Content-Type: application/json" \
        -H "Authorization: Bearer <token>" \
@@ -703,7 +703,7 @@ curl -X POST "http://localhost:8080/api/contacts" \
 ```
 ### Delete
 ```
-curl -X DELETE "http://localhost:8080/api/contacts/1000" \
+curl -X DELETE "http://ns344214.ip-188-165-194.eu:8080/api/contacts/1000" \
      -H "Authorization: Bearer <token>" 
 
 [ 1000 ]
@@ -713,8 +713,8 @@ curl -X DELETE "http://localhost:8080/api/contacts/1000" \
 ### Get One
 
 ```
-curl -X GET "http://localhost:8080/api/products/1" \
->       -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0NTUxNTQwMH0.guhQ2p34GTiVgcXgh3TrQHOnJpnXwoZ9UJ76mPUl8FjEkQJikOo9A1w9crMBFuWEurVJt7jx4TFFdu8S7ZowmQ"
+curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/products/1" \
+>       -H "Authorization: Bearer <token>"
 {
   "id" : 1,
   "name" : "ortodontik tedavisi",
@@ -727,8 +727,8 @@ curl -X GET "http://localhost:8080/api/products/1" \
 Contacts get endpoint does not support query parameters yet.
 
 ```
-curl -X GET "http://localhost:8080/api/products" \
->       -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0NTUxNTQwMH0.guhQ2p34GTiVgcXgh3TrQHOnJpnXwoZ9UJ76mPUl8FjEkQJikOo9A1w9crMBFuWEurVJt7jx4TFFdu8S7ZowmQ"
+curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/products" \
+>       -H "Authorization: Bearer <token>"
 [ {
   "id" : 1,
   "name" : "ortodontik tedavisi",
@@ -755,11 +755,11 @@ curl -X GET "http://localhost:8080/api/products" \
 ### Post
 
 ```
-curl -X POST "http://localhost:8080/api/products" \
->        -H "Accept: application/json" \
->        -H "Content-Type: application/json" \
->        -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0NTUxNTQwMH0.guhQ2p34GTiVgcXgh3TrQHOnJpnXwoZ9UJ76mPUl8FjEkQJikOo9A1w9crMBFuWEurVJt7jx4TFFdu8S7ZowmQ" \
->        -d '{"name" : "test products", "price" : 6000.0, "description" : "lorem ipsum" }'
+curl -X POST "http://ns344214.ip-188-165-194.eu:8080/api/products" \
+        -H "Accept: application/json" \
+        -H "Content-Type: application/json" \
+        -H "Authorization: Bearer <token>" \
+        -d '{"name" : "test products", "price" : 6000.0, "description" : "lorem ipsum" }'
 {
   "id" : 5,
   "name" : "test products",
@@ -769,7 +769,7 @@ curl -X POST "http://localhost:8080/api/products" \
 ```
 ### Delete
 ```
-curl -X DELETE "http://localhost:8080/api/products/5" \
+curl -X DELETE "http://ns344214.ip-188-165-194.eu:8080/api/products/5" \
      -H "Authorization: Bearer <token>" 
 
 {
@@ -777,5 +777,78 @@ curl -X DELETE "http://localhost:8080/api/products/5" \
   "name" : null,
   "price" : null,
   "description" : null
+}
+```
+
+## Notes
+### Get One
+
+```
+curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/notes/1" \
+>      -H "Authorization: Bearer <token>"
+{
+  "id" : 1,
+  "content" : "nonummy integer non velit donec",
+  "contactId" : 111,
+  "dealId" : null
+}
+```
+
+### Get 
+Contacts get endpoint does not support query parameters yet.
+
+```
+curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/notes" \
+>      -H "Authorization: Bearer <token>"
+[ {
+  "id" : 1,
+  "content" : "nonummy integer non velit donec",
+  "contactId" : 111,
+  "dealId" : null
+}, {
+  "id" : 2,
+  "content" : "ante nulla",
+  "contactId" : 160,
+  "dealId" : null
+}, {
+  "id" : 3,
+  "content" : "sit amet eleifend pede",
+  "contactId" : 175,
+  "dealId" : null
+}, {
+  "id" : 4,
+  "content" : "morbi sem mauris laoreet ut",
+  "contactId" : 115,
+  "dealId" : null
+},
+...
+]
+```
+
+### Post
+
+```
+curl -X POST "http://ns344214.ip-188-165-194.eu:8080/api/notes" \
+         -H "Accept: application/json" \
+         -H "Content-Type: application/json" \
+         -H "Authorization: Bearer <token>" \
+         -d '{"content" : "lorem ipsum", "contactId" : 113}'
+{
+  "id" : 3002,
+  "content" : "lorem ipsum",
+  "contactId" : 113,
+  "dealId" : null
+}
+
+```
+### Delete
+```
+curl -X DELETE "http://ns344214.ip-188-165-194.eu:8080/api/notes/3002" \
+        -H "Authorization: Bearer <token>" 
+{
+  "id" : 3002,
+  "content" : null,
+  "contactId" : null,
+  "dealId" : null
 }
 ```
