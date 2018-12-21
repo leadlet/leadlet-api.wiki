@@ -5,7 +5,7 @@
 * [Stages](#stages)  
 * [Deals](#deals)  
 * [Activities](#activities)  
-* [Contacts](#contacs)  
+* [Contacts](#contacts)  
 
 
 ## Sample Authenticated Request
@@ -680,4 +680,30 @@ curl -X GET "http://localhost:8080/api/contacts" \
   "email" : "lcaldron2@acquirethisname.com"
 }, ...
 ]
+```
+
+### Post
+
+```
+curl -X POST "http://localhost:8080/api/contacts" \
+       -H "Accept: application/json" \
+       -H "Content-Type: application/json" \
+       -H "Authorization: Bearer <token>" \
+       -d '{ "name" : "Elon Musk", "address" : "Mars", "login" : "emusk@gmail.com", "gender" : "M", "email" : "emusk@acquirethisname.com"}'
+{
+  "id" : 1000,
+  "name" : "Elon Musk",
+  "address" : "Mars",
+  "login" : "emusk@gmail.com",
+  "gender" : "M",
+  "phones" : [ ],
+  "email" : "emusk@acquirethisname.com"
+}
+```
+### Delete
+```
+curl -X DELETE "http://localhost:8080/api/contacts/1000" \
+     -H "Authorization: Bearer <token>" 
+
+[ 1000 ]
 ```
