@@ -418,6 +418,73 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/deals?q=pipeline_id:1%20
     "name" : "high price"
   }
 } ]
+
+### Post
+```
+curl -X POST "http://ns344214.ip-188-165-194.eu:8080/api/deals" \
+>         -H "Accept: application/json" \
+>         -H "Content-Type: application/json" \
+>         -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0NjI2MDk4OX0.ce6fzyITQ-SNENorzdnCrG89zN7ftoY210EQppTybV9wbsf7-8f022V5Dx2-Tbz7wOM20fiC7yokKatsr7x3Zw" \
+>         -d '{ "title" : "demo deal", "priority" : 2, "stage" : { "id" : 11, "name" : "Qualified", "pipelineId" : 1 }, "pipeline" : { "id" : 1, "name" : "Pre-Sales Pipeline" }, "person" : { "id" : 126, "name" : "Susanne", "address" : "Grigoriev", "title" : "sgrigorievq@themeforest.net", "phones" : [ ], "email" : "sgrigorievq@about.me" }, "agent" : { "id" : 11, "login" : "hpendered1@sakura.ne.jp", "firstName" : "Hyacinthe", "lastName" : "Pendered", "imageUrl" : "", "activated" : true, "langKey" : "en", "createdBy" : null, "createdDate" : null, "lastModifiedBy" : null, "lastModifiedDate" : null, "authorities" : [ { "name" : "ROLE_MANAGER" } ], "teamId" : 31, "teamLead" : true }, "createdDate" : "2018-11-20T19:20:48Z", "lastModifiedDate" : null, "possibleCloseDate" : null, "dealValue" : { "currency" : null, "potentialValue" : 11.25 }, "dealSource" : { "id" : 2, "name" : "Google" }, "dealChannel" : { "id" : 1, "name" : "Social Media Agent" }, "products" : [ { "id" : 1, "name" : "ortodontik tedavisi", "price" : 6000.0, "description" : "dislerdeki bozukluklar giderilir" } ], "activityStatus" : "EXPIRED", "dealStatus" : "NOT_SET", "lostReason" : { "id" : 1, "name" : "high price" } }'
+
+{
+  "id" : 1000,
+  "title" : "demo deal",
+  "priority" : 2,
+  "stage" : {
+    "id" : 11,
+    "name" : "Qualified",
+    "pipelineId" : 1
+  },
+  "pipeline" : {
+    "id" : 1,
+    "name" : "Pre-Sales Pipeline"
+  },
+  "contact" : null,
+  "agent" : {
+    "id" : 11,
+    "login" : "hpendered1@sakura.ne.jp",
+    "firstName" : "Hyacinthe",
+    "lastName" : "Pendered",
+    "imageUrl" : "",
+    "activated" : true,
+    "langKey" : "en",
+    "createdBy" : null,
+    "createdDate" : null,
+    "lastModifiedBy" : null,
+    "lastModifiedDate" : null,
+    "authorities" : [ {
+      "name" : "ROLE_MANAGER"
+    } ]
+  },
+  "createdDate" : "2018-12-30T12:56:44Z",
+  "lastModifiedDate" : "2018-12-30T12:56:44Z",
+  "possibleCloseDate" : null,
+  "dealValue" : {
+    "currency" : null,
+    "potentialValue" : 11.25
+  },
+  "dealSource" : {
+    "id" : 2,
+    "name" : "Google"
+  },
+  "dealChannel" : {
+    "id" : 1,
+    "name" : "Social Media Agent"
+  },
+  "products" : [ {
+    "id" : 1,
+    "name" : "ortodontik tedavisi",
+    "price" : 6000.0,
+    "description" : "dislerdeki bozukluklar giderilir"
+  } ],
+  "nearestActivityDate" : null,
+  "dealStatus" : "NOT_SET",
+  "lostReason" : {
+    "id" : 1,
+    "name" : "high price"
+  }
+
 ```
 
 ## Activities
