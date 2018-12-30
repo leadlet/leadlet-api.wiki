@@ -201,7 +201,7 @@ curl -X DELETE "http://ns344214.ip-188-165-194.eu:8080/api/stages/100" \
 ### Get Deal
 ```
 curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/deals/101" \
-> -H "Authorization: Bearer <your_token>"
+     -H "Authorization: Bearer <your_token>"
 {
   "id" : 101,
   "title" : "id luctus nec molestie sed justo",
@@ -269,8 +269,6 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/deals/101" \
     "name" : "high price"
   }
 }
-
-```
 
 ### Get Deals
 Deals endpoint supports query parameter `q`, we expect `q` in lucene query format. 
@@ -424,7 +422,7 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/deals?q=pipeline_id:1%20
 curl -X POST "http://ns344214.ip-188-165-194.eu:8080/api/deals" \
 >         -H "Accept: application/json" \
 >         -H "Content-Type: application/json" \
->         -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0NjI2MDk4OX0.ce6fzyITQ-SNENorzdnCrG89zN7ftoY210EQppTybV9wbsf7-8f022V5Dx2-Tbz7wOM20fiC7yokKatsr7x3Zw" \
+>         -H "Authorization: Bearer <token>" \
 >         -d '{ "title" : "demo deal", "priority" : 2, "stage" : { "id" : 11, "name" : "Qualified", "pipelineId" : 1 }, "pipeline" : { "id" : 1, "name" : "Pre-Sales Pipeline" }, "person" : { "id" : 126, "name" : "Susanne", "address" : "Grigoriev", "title" : "sgrigorievq@themeforest.net", "phones" : [ ], "email" : "sgrigorievq@about.me" }, "agent" : { "id" : 11, "login" : "hpendered1@sakura.ne.jp", "firstName" : "Hyacinthe", "lastName" : "Pendered", "imageUrl" : "", "activated" : true, "langKey" : "en", "createdBy" : null, "createdDate" : null, "lastModifiedBy" : null, "lastModifiedDate" : null, "authorities" : [ { "name" : "ROLE_MANAGER" } ], "teamId" : 31, "teamLead" : true }, "createdDate" : "2018-11-20T19:20:48Z", "lastModifiedDate" : null, "possibleCloseDate" : null, "dealValue" : { "currency" : null, "potentialValue" : 11.25 }, "dealSource" : { "id" : 2, "name" : "Google" }, "dealChannel" : { "id" : 1, "name" : "Social Media Agent" }, "products" : [ { "id" : 1, "name" : "ortodontik tedavisi", "price" : 6000.0, "description" : "dislerdeki bozukluklar giderilir" } ], "activityStatus" : "EXPIRED", "dealStatus" : "NOT_SET", "lostReason" : { "id" : 1, "name" : "high price" } }'
 
 {
@@ -486,7 +484,31 @@ curl -X POST "http://ns344214.ip-188-165-194.eu:8080/api/deals" \
   }
 
 ```
+### Delete
 
+```
+curl -X DELETE "http://localhost:8080/api/deals/1000" \
+         -H "Authorization: Bearer <token>"
+{
+  "id" : 1000,
+  "title" : null,
+  "priority" : null,
+  "stage" : null,
+  "pipeline" : null,
+  "contact" : null,
+  "agent" : null,
+  "createdDate" : null,
+  "lastModifiedDate" : null,
+  "possibleCloseDate" : null,
+  "dealValue" : null,
+  "dealSource" : null,
+  "dealChannel" : null,
+  "products" : null,
+  "activityStatus" : null,
+  "dealStatus" : null,
+  "lostReason" : null
+}
+```
 ## Activities
 ### Get
 Activities endpoint supports query parameter `q`, we expect `q` in lucene query format. 
