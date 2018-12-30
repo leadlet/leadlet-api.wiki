@@ -8,6 +8,7 @@
 * [Contacts](#contacts)  
 * [Products](#products)  
 * [Notes](#notes)  
+* [Agents](#agents)  
 
 ## Sample Authenticated Request
 First make authenticate request, get token, use token all preceding requests.
@@ -939,5 +940,104 @@ curl -X DELETE "http://ns344214.ip-188-165-194.eu:8080/api/notes/3002" \
   "content" : null,
   "contactId" : null,
   "dealId" : null
+}
+```
+
+## Agents
+### Get One
+
+```
+curl -X GET "http://localhost:8080/api/users/14" 
+  -H "Authorization: <token>"
+{
+  "id" : 14,
+  "login" : "czavattari4@spotify.com",
+  "firstName" : "Carry",
+  "lastName" : "Zavattari",
+  "imageUrl" : "",
+  "activated" : true,
+  "langKey" : "en",
+  "createdBy" : null,
+  "createdDate" : null,
+  "lastModifiedBy" : null,
+  "lastModifiedDate" : null,
+  "authorities" : [ {
+    "name" : "ROLE_MANAGER"
+  } ]
+}
+```
+
+### Get 
+Deals endpoint supports query parameter `q`, we expect `q` in lucene query format. 
+Here is the list of queryable fields:
+* id
+* first_name
+* last_name
+* login
+* app_account_id
+
+```
+curl -X GET "http://localhost:8080/api/users" 
+   -H "Authorization: Bearer <token>"
+[ {
+  "id" : 14,
+  "login" : "czavattari4@spotify.com",
+  "firstName" : "Carry",
+  "lastName" : "Zavattari",
+  "imageUrl" : "",
+  "activated" : true,
+  "langKey" : "en",
+  "createdBy" : null,
+  "createdDate" : null,
+  "lastModifiedBy" : null,
+  "lastModifiedDate" : null,
+  "authorities" : [ {
+    "name" : "ROLE_MANAGER"
+  } ]
+},
+...
+]
+```
+
+### Post
+
+```
+curl -X POST "http://localhost:8080/api/users" \
+          -H "Accept: application/json" \
+          -H "Content-Type: application/json" \
+          -H "Authorization: Bearer <token>" \
+>          -d '{ "login" : "demo@demouser.com", "firstName" : "Carry", "lastName" : "Zavattari", "imageUrl" : "", "activated" : true, "langKey" : "en", "createdBy" : null, "createdDate" : null, "lastModifiedBy" : null, "lastModifiedDate" : null, "authorities" : [ { "name" : "ROLE_MANAGER" }]}'
+{
+  "id" : 95,
+  "appAccount" : null,
+  "login" : "demo@demouser.com",
+  "firstName" : "Carry",
+  "lastName" : "Zavattari",
+  "activated" : true,
+  "langKey" : "en",
+  "imageUrl" : "",
+  "resetDate" : "2018-12-30T13:22:29.313Z",
+  "activities" : null,
+  "deals" : null
+}
+
+```
+### Delete
+```
+curl -X DELETE "http://localhost:8080/api/users/95" \
+         -H "Authorization: Bearer <token>" 
+{
+  "id" : 95,
+  "login" : null,
+  "firstName" : null,
+  "lastName" : null,
+  "imageUrl" : null,
+  "activated" : false,
+  "langKey" : null,
+  "createdBy" : null,
+  "createdDate" : null,
+  "lastModifiedBy" : null,
+  "lastModifiedDate" : null,
+  "authorities" : null
 }
 ```
