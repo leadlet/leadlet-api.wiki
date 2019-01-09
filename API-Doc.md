@@ -417,6 +417,7 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/deals?q=pipeline_id:1%20
     "name" : "high price"
   }
 } ]
+```
 
 ### Post
 
