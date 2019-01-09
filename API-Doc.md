@@ -434,7 +434,10 @@ curl -X POST "http://localhost:8080/api/deals" \
   "stage_id": 11,
   "pipeline_id": 1,
   "contact_id": 126,
-  "agent_id": 11
+  "agent_id": 11,	
+  "deal_source_id": 2,
+  "deal_channel_id":1,
+  "product_ids": [1]
 }'
 
 {
