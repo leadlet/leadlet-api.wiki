@@ -419,6 +419,7 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/deals?q=pipeline_id:1%20
 } ]
 
 ### Post
+
 ```
 curl -X POST "http://ns344214.ip-188-165-194.eu:8080/api/deals" \
 >         -H "Accept: application/json" \
