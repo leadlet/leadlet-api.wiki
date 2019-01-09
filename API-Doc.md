@@ -424,11 +424,18 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/deals?q=pipeline_id:1%20
 ### Post
 
 ```
-curl -X POST "http://ns344214.ip-188-165-194.eu:8080/api/deals" \
->         -H "Accept: application/json" \
->         -H "Content-Type: application/json" \
->         -H "Authorization: Bearer <token>" \
->         -d '{ "title" : "demo deal", "priority" : 2, "stage" : { "id" : 11, "name" : "Qualified", "pipelineId" : 1 }, "pipeline" : { "id" : 1, "name" : "Pre-Sales Pipeline" }, "person" : { "id" : 126, "name" : "Susanne", "address" : "Grigoriev", "title" : "sgrigorievq@themeforest.net", "phones" : [ ], "email" : "sgrigorievq@about.me" }, "agent" : { "id" : 11, "login" : "hpendered1@sakura.ne.jp", "firstName" : "Hyacinthe", "lastName" : "Pendered", "imageUrl" : "", "activated" : true, "langKey" : "en", "createdBy" : null, "createdDate" : null, "lastModifiedBy" : null, "lastModifiedDate" : null, "authorities" : [ { "name" : "ROLE_MANAGER" } ], "teamId" : 31, "teamLead" : true }, "createdDate" : "2018-11-20T19:20:48Z", "lastModifiedDate" : null, "possibleCloseDate" : null, "dealValue" : { "currency" : null, "potentialValue" : 11.25 }, "dealSource" : { "id" : 2, "name" : "Google" }, "dealChannel" : { "id" : 1, "name" : "Social Media Agent" }, "products" : [ { "id" : 1, "name" : "ortodontik tedavisi", "price" : 6000.0, "description" : "dislerdeki bozukluklar giderilir" } ], "activityStatus" : "EXPIRED", "dealStatus" : "NOT_SET", "lostReason" : { "id" : 1, "name" : "high price" } }'
+curl -X POST "http://localhost:8080/api/deals" \
+         -H "Accept: application/json" \
+         -H "Content-Type: application/json" \
+         -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiZnVybW9uZ2VyMEB4aW5odWFuZXQuY29tIiwiYXV0aCI6IlJPTEVfTUFOQUdFUiIsImFjY291bnQiOjEsImV4cCI6MTU0NzE1NjU5NH0.z41GXTCu5R1rYJFdFmtI5hKfVqbdeS5p6G5s1s4LNqM0kMNUGsG3QA4QYUFkxKP-sYPPTD50Uy-GpAy72Rd_ug" \
+         -d '{
+  "title": "demo deal",
+  "priority": 2,
+  "stage_id": 11,
+  "pipeline_id": 1,
+  "contact_id": 126,
+  "agent_id": 11
+}'
 
 {
   "id" : 1000,
