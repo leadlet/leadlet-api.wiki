@@ -200,6 +200,7 @@ curl -X DELETE "http://ns344214.ip-188-165-194.eu:8080/api/stages/100" \
 ## Deals
 
 ### Get Deal
+
 ```
 curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/deals/101" \
      -H "Authorization: Bearer <your_token>"
@@ -270,6 +271,7 @@ curl -X GET "http://ns344214.ip-188-165-194.eu:8080/api/deals/101" \
     "name" : "high price"
   }
 }
+```
 
 ### Get Deals
 Deals endpoint supports query parameter `q`, we expect `q` in lucene query format. 
@@ -487,6 +489,7 @@ curl -X POST "http://ns344214.ip-188-165-194.eu:8080/api/deals" \
   }
 
 ```
+
 ### Delete
 
 ```
@@ -512,6 +515,7 @@ curl -X DELETE "http://localhost:8080/api/deals/1000" \
   "lostReason" : null
 }
 ```
+
 ## Activities
 ### Get
 Activities endpoint supports query parameter `q`, we expect `q` in lucene query format. 
